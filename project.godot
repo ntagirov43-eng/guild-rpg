@@ -1,0 +1,56 @@
+; Engine configuration file.
+; Guild RPG — top-down 3/4 pixel-art RPG (LPC), stage 2
+; Godot 4.7.2
+
+config_version=5
+
+[application]
+
+config/name="Guild RPG"
+boot_splash/bg_color=Color(0.1, 0.07, 0.05, 1)
+boot_splash/image="res://assets/ninja/boot_splash.png"
+boot_splash/use_filter=false
+config/description="Фэнтези-RPG top-down 3/4 (пиксель-арт LPC): гильдия, добыча ресурсов, бои и задания. Этап 2 + интеграция внешних систем (InventorySystem, MonsterStats, StoryQuestSystem, BalanceSystem)."
+run/main_scene="res://scenes/main.tscn"
+config/icon="res://assets/icon.png"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+Events="*res://scripts/events.gd"
+Progress="*res://scripts/progress.gd"
+Saves="*res://scripts/saves.gd"
+Merchants="*res://scripts/merchants.gd"
+Skinning="*res://scripts/skinning.gd"
+Spells="*res://scripts/spells.gd"
+SkillTree="*res://scripts/skill_tree.gd"
+Mining="*res://scripts/mining.gd"
+TreeChopping="*res://scripts/tree_chopping.gd"
+Settings="*res://scripts/settings.gd"
+Inventory="*res://claude/inventory_system_claude.gd"
+StoryQuests="*res://claude/story_quest_system_claude.gd"
+Crafting="*res://claude/crafting_system_claude.gd"
+Achievements="*res://claude/achievement_system_claude.gd"
+GamePause="*res://claude/game_pause.gd"
+ZoneState="*res://claude/zone_state_claude.gd"
+TimeSystem="*res://claude/time_system_claude.gd"
+
+[audio]
+
+buses/default_bus_layout="res://default_bus_layout.tres"
+
+[display]
+
+window/size/viewport_width=1152
+window/size/viewport_height=648
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.04, 0.1, 0.04, 1)
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true
