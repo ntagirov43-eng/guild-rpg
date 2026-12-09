@@ -1,0 +1,6 @@
+var r_ores1: Dictionary = CatalogOresSurfacePack.register(Inventory)
+	if not Array(r_ores1["errors"]).is_empty():
+		push_error("Ошибки регистрации Части 4: " + str(r_ores1["errors"]))
+	if OS.is_debug_build():
+		var check: Dictionary = ItemCatalogValidator.run_all_checks(Inventory)
+		assert(bool(check["ok"]), "CatalogValidator failed: " + str(check["errors"]))

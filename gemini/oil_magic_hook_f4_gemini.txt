@@ -1,0 +1,8 @@
+var oil_magic: WeaponOilMagicSystem
+var maidens_gifts: MaidensGiftSystem
+
+# В _ready() после _init_state():
+oil_magic = WeaponOilMagicSystem.new()
+add_child(oil_magic)
+maidens_gifts = MaidensGiftSystem.new()
+add_child(maidens_gifts)

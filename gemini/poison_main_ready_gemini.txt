@@ -1,0 +1,7 @@
+poison_system = PoisonSystem.new()
+	add_child(poison_system)
+	poison_system.set_hero_resist_provider(func() -> float:
+		return ItemCatalogCore.get_equipped_poison_resist(Inventory))
+	poison_system.hero_poison_changed.connect(func(_s: int, _t: float, _d: float) -> void:
+		if hud and hud.has_method("update_statuses"):
+			hud.update_statuses(poison_system.get_hero_status_text()))

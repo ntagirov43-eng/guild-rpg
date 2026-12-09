@@ -1,0 +1,7 @@
+var r_pick: Dictionary = CatalogPickaxesPack.register(Inventory)
+	var r_axe: Dictionary = CatalogAxesPack.register(Inventory)
+	if not Array(r_pick["errors"]).is_empty() or not Array(r_axe["errors"]).is_empty():
+		push_error("Ошибки регистрации Части 3: %s | %s" % [str(r_pick["errors"]), str(r_axe["errors"])])
+	if OS.is_debug_build():
+		var check: Dictionary = ItemCatalogValidator.run_all_checks(Inventory)
+		assert(bool(check["ok"]), "CatalogValidator failed: " + str(check["errors"]))

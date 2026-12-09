@@ -1,0 +1,6 @@
+var world_sources: CatalogWorldSources
+
+# В _ready() после _init_state():
+world_sources = CatalogWorldSources.new()
+add_child(world_sources)
+world_sources.bind(self)

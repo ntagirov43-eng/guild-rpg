@@ -1,0 +1,2 @@
+if world_sources != null and world_sources.try_mine_near(self, player.global_position):
+	return true

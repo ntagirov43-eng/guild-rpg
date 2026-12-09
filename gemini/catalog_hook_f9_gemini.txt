@@ -1,0 +1,8 @@
+out.append_array(CatalogTradeIntegration.build_master_actions(self, npc_id))
+
+# В set_hero_resist_provider для PoisonSystem:
+poison_system.set_hero_resist_provider(func() -> float:
+	return clampf(ItemCatalogCore.get_equipped_poison_resist(Inventory) + CatalogCraftUpgradesPack.get_upgrade_float("poison_resist"), 0.0, PoisonSystem.MAX_RESIST))
+
+# В _active_max_hp_bonus():
+total += CatalogCraftUpgradesPack.get_upgrade_int("max_hp")

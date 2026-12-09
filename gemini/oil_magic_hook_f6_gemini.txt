@@ -1,0 +1,2 @@
+if oil_magic != null and oil_magic.try_use_item(self, item_id):
+	return true

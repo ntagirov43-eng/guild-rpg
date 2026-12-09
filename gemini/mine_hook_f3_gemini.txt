@@ -1,0 +1,5 @@
+var mine_overhaul: MineOverhaulSystem
+
+# В _ready():
+mine_overhaul = MineOverhaulSystem.new()
+add_child(mine_overhaul)

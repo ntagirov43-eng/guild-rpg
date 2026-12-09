@@ -1,0 +1,64 @@
+## Режим руки для систем: axe / pickaxe / knife / sickle / weapon / hand.
+## Автоматически распознаёт все базовые и расширенные (Часть 3) кирки и топоры.
+func get_hand_mode() -> StringName:
+	var item_id: String = get_active_hand_item()
+	if item_id == "":
+		return &"hand"
+	match item_id:
+		"tool_axe", "steel_axe":
+			return &"axe"
+		"pickaxe_wood", "pickaxe_iron", "pickaxe_steel":
+			return &"pickaxe"
+		"skinning_knife":
+			return &"knife"
+		"sickle":
+			return &"sickle"
+	var meta: Dictionary = ItemCatalogCore.get_meta(item_id)
+	var cat: String = String(meta.get("category", ""))
+	if cat == "axe":
+		return &"axe"
+	if cat == "pickaxe":
+		return &"pickaxe"
+	return &"weapon"
+
+
+## Бонус дополнительной добычи от надетого инструмента (yield_bonus).
+func get_active_tool_yield_bonus() -> int:
+	var tool_id: String = Inventory.get_equipped("tool")
+	if tool_id == "":
+		return 0
+	var info: Dictionary = Inventory.get_item_info(tool_id)
+	return int(Dictionary(info.get("stats", {})).get("yield_bonus", 0))
+
+
+## Переключатель руки (кнопка HUD): перебирает все имеющиеся у героя инструменты
+## (и базовые, и новые из Части 3), затем возвращает свободную руку (оружие).
+func cycle_hand_tool() -> void:
+	var owned: Array[String] = []
+	var cur: String = Inventory.get_equipped("tool")
+	if cur != "":
+		owned.append(cur)
+	for id_var: Variant in Inventory.get_bag().keys():
+		var tid: String = String(id_var)
+		if tid == cur or Inventory.get_count(tid) < 1:
+			continue
+		var info: Dictionary = Inventory.get_item_info(tid)
+		if String(info.get("type", "")) == "tool":
+			owned.append(tid)
+	owned.sort()
+	if owned.is_empty():
+		show_message("У вас нет инструментов. Топор и кирку продаёт Марта.")
+		return
+	var idx: int = owned.find(cur)
+	var next_idx: int = 0 if idx < 0 else (idx + 1) % (owned.size() + 1)
+	if next_idx >= owned.size():
+		if Inventory.unequip("tool"):
+			show_message("Рука свободна: действует оружие.")
+	else:
+		var next_id: String = owned[next_idx]
+		if Inventory.equip(next_id):
+			show_message("В руке: %s" % String(Inventory.get_item_info(next_id).get("name", next_id)))
+	if player and player.has_method("refresh_equipment"):
+		player.refresh_equipment()
+	if hud:
+		hud.refresh()

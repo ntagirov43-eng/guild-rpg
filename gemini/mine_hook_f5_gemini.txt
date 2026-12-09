@@ -1,0 +1,2 @@
+if mine_overhaul != null:
+	mine_overhaul.spawn_for_zone(self, zone_id)

@@ -1,0 +1,1 @@
+CatalogPotionsMagicPack.register(Inventory)

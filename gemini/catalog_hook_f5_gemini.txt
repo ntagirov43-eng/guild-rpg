@@ -1,0 +1,3 @@
+CatalogCraftUpgradesPack.register(Inventory)
+Events.save_collect.connect(func(d: Dictionary) -> void: d["catalog_upgrades"] = CatalogCraftUpgradesPack.save_data())
+Events.load_apply.connect(func(d: Dictionary) -> void: CatalogCraftUpgradesPack.load_data(Dictionary(d.get("catalog_upgrades", {}))))

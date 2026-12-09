@@ -1,0 +1,7 @@
+var r_wpn: Dictionary = CatalogWeaponsPack.register(Inventory)
+	var r_arm: Dictionary = CatalogArmorPack.register(Inventory)
+	if not Array(r_wpn["errors"]).is_empty() or not Array(r_arm["errors"]).is_empty():
+		push_error("Ошибки регистрации Части 2: %s | %s" % [str(r_wpn["errors"]), str(r_arm["errors"])])
+	if OS.is_debug_build():
+		var check: Dictionary = ItemCatalogValidator.run_all_checks(Inventory)
+		assert(bool(check["ok"]), "CatalogValidator failed: " + str(check["errors"]))

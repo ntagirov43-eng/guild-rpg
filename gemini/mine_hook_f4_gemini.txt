@@ -1,0 +1,4 @@
+CatalogOresDeepPack.register(Inventory)
+if OS.is_debug_build():
+	var check: Dictionary = ItemCatalogValidator.run_all_checks(Inventory)
+	assert(bool(check["ok"]), "CatalogValidator failed: " + str(check["errors"]))

@@ -1,0 +1,3 @@
+var w_poison: Dictionary = ItemCatalogCore.get_equipped_weapon_poison(Inventory)
+	if not w_poison.is_empty() and rng.randf() < float(w_poison["chance"]):
+		poison_system.apply_poison_to_monster(target, float(w_poison["dps"]), float(w_poison["duration"]), int(w_poison["stacks"]))

@@ -1,0 +1,15 @@
+const MONSTER_RESPAWN_DAYS: int = 7
+
+# Внутри _roll_dig_stone_loot(zone_id: StringName, layer: int):
+	for entry_var: Variant in drops:
+		var entry: Dictionary = entry_var
+		var item_id: StringName = entry[&"id"]
+		var bonus := 0.0
+		if item_id == &"ore":
+			bonus = float(_bonuses.get(&"ore_chance_add", 0.0))
+		elif item_id == &"crystal":
+			bonus = float(_bonuses.get(&"crystal_bonus_chance", 0.0))
+		elif item_id == &"gold_ore":
+			bonus = float(_bonuses.get(&"gold_ore_bonus_chance", 0.0))
+		if _rng.randf() <= clampf(float(entry[&"chance"]) + bonus, 0.0, 1.0):
+			loot[item_id] = int(loot.get(item_id, 0)) + 1

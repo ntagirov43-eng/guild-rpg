@@ -1,0 +1,4 @@
+if npc_id == "edward" and oil_magic != null:
+	out.append_array(oil_magic.build_guild_alchemy_actions(self))
+if maidens_gifts != null:
+	out.append_array(maidens_gifts.build_gift_actions(self, npc_id))

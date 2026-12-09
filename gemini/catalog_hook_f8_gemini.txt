@@ -1,0 +1,2 @@
+if CatalogCraftUpgradesPack.try_apply_upgrade_item(self, item_id):
+	return true
