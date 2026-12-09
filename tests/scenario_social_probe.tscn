@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://scensocial2026"]
+
+[ext_resource type="Script" path="res://tests/scenario_social_probe.gd" id="1"]
+
+[node name="ScenarioSocialProbe" type="Node"]
+script = ExtResource("1")
