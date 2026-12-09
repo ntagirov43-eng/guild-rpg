@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tools/take_screenshots7.gd" id="1_shot7"]
+
+[node name="ScreenshotTool7" type="Node"]
+script = ExtResource("1_shot7")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://scenshot2026"]
+
+[ext_resource type="Script" path="res://tools/scenario_screenshots.gd" id="1"]
+
+[node name="ScenarioScreenshots" type="Node"]
+script = ExtResource("1")
