@@ -1,0 +1,578 @@
+{
+ "prop_tent": {
+  "sheet": "nature",
+  "row": 1,
+  "col_idx": 1,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0101.png"
+ },
+ "prop_campfire_pot": {
+  "sheet": "nature",
+  "row": 1,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0102.png"
+ },
+ "prop_broken_wagon": {
+  "sheet": "nature",
+  "row": 1,
+  "col_idx": 3,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0103.png"
+ },
+ "prop_stump_axe": {
+  "sheet": "nature",
+  "row": 1,
+  "col_idx": 4,
+  "w": 1,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0104.png"
+ },
+ "prop_mossy_log": {
+  "sheet": "nature",
+  "row": 2,
+  "col_idx": 1,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0201.png"
+ },
+ "prop_flower_bush": {
+  "sheet": "nature",
+  "row": 2,
+  "col_idx": 2,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_nature_0202.png"
+ },
+ "prop_mushrooms_red": {
+  "sheet": "nature",
+  "row": 2,
+  "col_idx": 3,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_nature_0203.png"
+ },
+ "prop_mossy_boulder": {
+  "sheet": "nature",
+  "row": 2,
+  "col_idx": 4,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0204.png"
+ },
+ "prop_footbridge": {
+  "sheet": "nature",
+  "row": 3,
+  "col_idx": 1,
+  "w": 2,
+  "h": 2,
+  "col": false,
+  "file": "assets/decor_new/decor_nature_0301.png"
+ },
+ "prop_hay_stack": {
+  "sheet": "nature",
+  "row": 3,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0302.png"
+ },
+ "prop_wayside_shrine": {
+  "sheet": "nature",
+  "row": 3,
+  "col_idx": 3,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0303.png"
+ },
+ "prop_log_bench": {
+  "sheet": "nature",
+  "row": 3,
+  "col_idx": 4,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0304.png"
+ },
+ "prop_scarecrow": {
+  "sheet": "nature",
+  "row": 4,
+  "col_idx": 1,
+  "w": 1,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0401.png"
+ },
+ "prop_firewood_pile": {
+  "sheet": "nature",
+  "row": 4,
+  "col_idx": 2,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0402.png"
+ },
+ "prop_forest_pond": {
+  "sheet": "nature",
+  "row": 4,
+  "col_idx": 3,
+  "w": 3,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0403.png"
+ },
+ "prop_mossy_statue": {
+  "sheet": "nature",
+  "row": 4,
+  "col_idx": 4,
+  "w": 2,
+  "h": 3,
+  "col": true,
+  "file": "assets/decor_new/decor_nature_0404.png"
+ },
+ "prop_merchant_cart": {
+  "sheet": "village",
+  "row": 1,
+  "col_idx": 1,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0101.png"
+ },
+ "prop_market_stall": {
+  "sheet": "village",
+  "row": 1,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0102.png"
+ },
+ "prop_clothesline": {
+  "sheet": "village",
+  "row": 1,
+  "col_idx": 3,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0103.png"
+ },
+ "prop_flowerbed": {
+  "sheet": "village",
+  "row": 1,
+  "col_idx": 4,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0104.png"
+ },
+ "prop_stone_gate": {
+  "sheet": "village",
+  "row": 2,
+  "col_idx": 1,
+  "w": 3,
+  "h": 2,
+  "col": "center",
+  "file": "assets/decor_new/decor_village_0201.png"
+ },
+ "prop_hitching_trough": {
+  "sheet": "village",
+  "row": 2,
+  "col_idx": 2,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0202.png"
+ },
+ "prop_water_barrel": {
+  "sheet": "village",
+  "row": 2,
+  "col_idx": 3,
+  "w": 1,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0203.png"
+ },
+ "prop_timber_stack": {
+  "sheet": "village",
+  "row": 2,
+  "col_idx": 4,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0204.png"
+ },
+ "prop_beehive": {
+  "sheet": "village",
+  "row": 3,
+  "col_idx": 1,
+  "w": 1,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0301.png"
+ },
+ "prop_garden_patch": {
+  "sheet": "village",
+  "row": 3,
+  "col_idx": 2,
+  "w": 3,
+  "h": 2,
+  "col": false,
+  "file": "assets/decor_new/decor_village_0302.png"
+ },
+ "prop_knight_fountain": {
+  "sheet": "village",
+  "row": 3,
+  "col_idx": 3,
+  "w": 3,
+  "h": 3,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0303.png"
+ },
+ "prop_brick_oven": {
+  "sheet": "village",
+  "row": 3,
+  "col_idx": 4,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0304.png"
+ },
+ "prop_wood_shed": {
+  "sheet": "village",
+  "row": 4,
+  "col_idx": 1,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0401.png"
+ },
+ "prop_ivy_arch": {
+  "sheet": "village",
+  "row": 4,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": false,
+  "file": "assets/decor_new/decor_village_0402.png"
+ },
+ "prop_tavern_table": {
+  "sheet": "village",
+  "row": 4,
+  "col_idx": 3,
+  "w": 3,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0403.png"
+ },
+ "prop_stone_bench_lamp": {
+  "sheet": "village",
+  "row": 4,
+  "col_idx": 4,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_village_0404.png"
+ },
+ "prop_minecart_full": {
+  "sheet": "mine",
+  "row": 1,
+  "col_idx": 1,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0101.png"
+ },
+ "prop_minecart_empty": {
+  "sheet": "mine",
+  "row": 1,
+  "col_idx": 2,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0102.png"
+ },
+ "prop_mine_timber": {
+  "sheet": "mine",
+  "row": 1,
+  "col_idx": 3,
+  "w": 3,
+  "h": 2,
+  "col": "center",
+  "file": "assets/decor_new/decor_mine_0103.png"
+ },
+ "prop_rubble_pile": {
+  "sheet": "mine",
+  "row": 1,
+  "col_idx": 4,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0104.png"
+ },
+ "prop_glow_mushrooms": {
+  "sheet": "mine",
+  "row": 2,
+  "col_idx": 1,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_mine_0201.png"
+ },
+ "prop_crystal_cluster": {
+  "sheet": "mine",
+  "row": 2,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0202.png"
+ },
+ "prop_miner_skeleton": {
+  "sheet": "mine",
+  "row": 2,
+  "col_idx": 3,
+  "w": 2,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_mine_0203.png"
+ },
+ "prop_broken_crate_pick": {
+  "sheet": "mine",
+  "row": 2,
+  "col_idx": 4,
+  "w": 1,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0204.png"
+ },
+ "prop_rail_buffer": {
+  "sheet": "mine",
+  "row": 3,
+  "col_idx": 1,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0301.png"
+ },
+ "prop_powder_barrels": {
+  "sheet": "mine",
+  "row": 3,
+  "col_idx": 2,
+  "w": 2,
+  "h": 1,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0302.png"
+ },
+ "prop_deep_altar": {
+  "sheet": "mine",
+  "row": 3,
+  "col_idx": 3,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0303.png"
+ },
+ "prop_stalagmites": {
+  "sheet": "mine",
+  "row": 3,
+  "col_idx": 4,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0304.png"
+ },
+ "prop_cave_puddle": {
+  "sheet": "mine",
+  "row": 4,
+  "col_idx": 1,
+  "w": 2,
+  "h": 2,
+  "col": false,
+  "file": "assets/decor_new/decor_mine_0401.png"
+ },
+ "prop_mine_winch": {
+  "sheet": "mine",
+  "row": 4,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0402.png"
+ },
+ "prop_iron_brazier": {
+  "sheet": "mine",
+  "row": 4,
+  "col_idx": 3,
+  "w": 1,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0403.png"
+ },
+ "prop_collapsed_tunnel": {
+  "sheet": "mine",
+  "row": 4,
+  "col_idx": 4,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mine_0404.png"
+ },
+ "prop_giant_ribs": {
+  "sheet": "mystic",
+  "row": 1,
+  "col_idx": 1,
+  "w": 3,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0101.png"
+ },
+ "prop_lava_crater": {
+  "sheet": "mystic",
+  "row": 1,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0102.png"
+ },
+ "prop_ruin_arch": {
+  "sheet": "mystic",
+  "row": 1,
+  "col_idx": 3,
+  "w": 3,
+  "h": 2,
+  "col": "center",
+  "file": "assets/decor_new/decor_mystic_0103.png"
+ },
+ "prop_rune_monolith": {
+  "sheet": "mystic",
+  "row": 1,
+  "col_idx": 4,
+  "w": 2,
+  "h": 3,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0104.png"
+ },
+ "prop_gloam_fern": {
+  "sheet": "mystic",
+  "row": 2,
+  "col_idx": 1,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_mystic_0201.png"
+ },
+ "prop_web_cocoon": {
+  "sheet": "mystic",
+  "row": 2,
+  "col_idx": 2,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0202.png"
+ },
+ "prop_seal_pedestal": {
+  "sheet": "mystic",
+  "row": 2,
+  "col_idx": 3,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0203.png"
+ },
+ "prop_crystal_spire": {
+  "sheet": "mystic",
+  "row": 2,
+  "col_idx": 4,
+  "w": 2,
+  "h": 3,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0204.png"
+ },
+ "prop_abyss_fissure": {
+  "sheet": "mystic",
+  "row": 3,
+  "col_idx": 1,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0301.png"
+ },
+ "prop_skull_totem": {
+  "sheet": "mystic",
+  "row": 3,
+  "col_idx": 2,
+  "w": 1,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0302.png"
+ },
+ "prop_sword_stone": {
+  "sheet": "mystic",
+  "row": 3,
+  "col_idx": 3,
+  "w": 2,
+  "h": 2,
+  "col": true,
+  "file": "assets/decor_new/decor_mystic_0303.png"
+ },
+ "decal_wildflowers": {
+  "sheet": "mystic",
+  "row": 3,
+  "col_idx": 4,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_mystic_0304.png"
+ },
+ "decal_forest_fern": {
+  "sheet": "mystic",
+  "row": 4,
+  "col_idx": 1,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_mystic_0401.png"
+ },
+ "decal_pebbles_twigs": {
+  "sheet": "mystic",
+  "row": 4,
+  "col_idx": 2,
+  "w": 1,
+  "h": 1,
+  "col": false,
+  "file": "assets/decor_new/decor_mystic_0402.png"
+ },
+ "decal_dry_cracks": {
+  "sheet": "mystic",
+  "row": 4,
+  "col_idx": 3,
+  "w": 2,
+  "h": 2,
+  "col": false,
+  "file": "assets/decor_new/decor_mystic_0403.png"
+ },
+ "decal_rune_circle": {
+  "sheet": "mystic",
+  "row": 4,
+  "col_idx": 4,
+  "w": 3,
+  "h": 3,
+  "col": false,
+  "file": "assets/decor_new/decor_mystic_0404.png"
+ }
+}

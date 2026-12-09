@@ -1,0 +1,289 @@
+Universal LPC Spritesheet Character Generator (sanderfrenken) — кредиты использованных слоёв.
+Источник: https://github.com/sanderfrenken/Universal-LPC-Spritesheet-Character-Generator
+
+== beards_trimmed.json — Trimmed Beard
+   file: beards/beard/trimmed
+   authors: ElizaWy
+   licenses: OGA-BY 3.0
+
+== beards_winter.json — Winter Beard
+   file: beards/beard/winter
+   authors: bluecarrot16
+   licenses: CC0
+
+== body.json — Body color
+   file: body/bodies/male
+   authors: bluecarrot16, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sj?lund (wulax), Stephen Challener (Redshrike)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: see details at https://opengameart.org/content/lpc-character-bases; 'Thick' Male Revised Run/Climb by JaidynReiman (based on ElizaWy's LPC Revised)
+   file: body/bodies/female
+   authors: Benjamin K. Smith (BenCreating), bluecarrot16, TheraHedwig, Evert, MuffinElZangano, Durrani, Pierre Vigier (pvigier), ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: see details at https://opengameart.org/content/lpc-character-bases
+   file: body/bodies/muscular
+   authors: bluecarrot16, Evert, TheraHedwig, MuffinElZangano, Durrani, Sander Frenken (castelonia), Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), dalonedrau, Stephen Challener (Redshrike)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: see details at https://opengameart.org/content/lpc-character-bases
+   file: body/bodies/teen
+   authors: bluecarrot16, Evert, TheraHedwig, Benjamin K. Smith (BenCreating), MuffinElZangano, Durrani, Pierre Vigier (pvigier), Eliza Wyatt (ElizaWy), Matthew Krohn (makrohn), Johannes Sj?lund (wulax), Stephen Challener (Redshrike)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   file: body/bodies/pregnant
+   authors: bluecarrot16, Evert, TheraHedwig, MuffinElZangano, Durrani, Benjamin K. Smith (BenCreating), Pierre Vigier (pvigier), Eliza Wyatt (ElizaWy), Matthew Krohn (makrohn), Johannes Sj?lund (wulax), Stephen Challener (Redshrike)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: see details at https://opengameart.org/content/lpc-character-bases; Pregnant Revised Run/Combat Idle/Emotes by JaidynReiman (based on ElizaWy's LPC Revised)
+   file: body/bodies/child
+   authors: bluecarrot16, Benjamin K. Smith (BenCreating), ElizaWy, MuffinElZangano, Durrani, Nila122, kheftel, Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+
+== dress_slit.json — Slit dress
+   file: dress/slit
+   authors: Nila122, ElizaWy, bluecarrot16
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+   notes: original "TightDress" by Nila122, by ElizaWy, extended to all animation frames and edited for v3 bases by bluecarrot16
+
+== eyes.json — Eyes
+   file: eyes/human
+   authors: JaidynReiman, Matthew Krohn (makrohn), Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by Redshrike, mapped to all frames by Matthew Krohn & JaidynReiman
+   file: eyes/human/adult/gray.png
+   authors: Mark Weyer, Johannes Sjölund (wulax), Matthew Krohn (makrohn), Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by Redshrike, color by Mark Weyer & Wulax, mapped to all frames by Matthew Krohn & JaidynReiman
+
+== feet_shoes.json — Shoes
+   file: feet/shoes
+   authors: bluecarrot16, Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by wulax, edited for v3 base by bluecarrot16
+   file: feet/shoes/female
+   authors: Joe White, Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by wulax, edited for female base by Joe White, edited for v3 base by bluecarrot16
+
+== hair_balding.json — Balding
+   file: hair/balding
+   authors: ElizaWy
+   licenses: OGA-BY 3.0
+
+== hair_curly_long.json — Curly long
+   file: hair/curly_long
+   authors: ElizaWy
+   licenses: OGA-BY 3.0
+
+== hair_long.json — Long
+   file: hair/long
+   authors: Manuel Riecke (MrBeast)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== hair_messy1.json — Messy1
+   file: hair/messy1
+   authors: Manuel Riecke (MrBeast)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== hair_plain.json — Plain
+   file: hair/plain
+   authors: Manuel Riecke (MrBeast), Joe White
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== hair_shorthawk.json — Shorthawk
+   file: hair/shorthawk
+   authors: Manuel Riecke (MrBeast)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== hair_unkempt.json — Unkempt
+   file: hair/unkempt
+   authors: Manuel Riecke (MrBeast)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== hat_helmet_barbuta.json — Barbuta
+   file: hat/helmet/barbuta
+   authors: bluecarrot16
+   licenses: OGA-BY 3.0, CC-BY 3.0, CC-BY 4.0, GPL 2.0, GPL 3.0
+
+== hat_helmet_nasal.json — Nasal helm
+   file: hat/helmet/nasal
+   authors: bluecarrot16
+   licenses: CC-BY 3.0, CC-BY 4.0, OGA-BY 3.0, GPL 2.0, GPL 3.0
+
+== hat_hood_cloth.json — Hood
+   file: hat/cloth/hood
+   authors: Johannes Sjölund (wulax), JaidynReiman
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: Brown hood by Wulax, original black/white recolors by ??, mapped to idle/run/jump/revised combat by JaidynReiman, along with additional recolors.
+
+== heads_human_female.json — Human female
+   file: head/heads/human/female
+   authors: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original head by Redshrike, tweaks by BenCreating, modular version by bluecarrot16
+
+== heads_human_male.json — Human male
+   file: head/heads/human/male
+   authors: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original head by Redshrike, tweaks by BenCreating, modular version by bluecarrot16
+
+== heads_human_male_elderly.json — Human male elderly
+   file: head/heads/human/male_elderly
+   authors: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY 3.0
+
+== legs_pants.json — Pants
+   file: legs/pants/male
+   authors: bluecarrot16, JaidynReiman, ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+   notes: original male pants by wulax, recolors and edits to v3 base by bluecarrot16, climb/jump/run/sit/emotes/revised combat by JaidynReiman based on ElizaWy's LPC Revised
+   file: legs/pants/thin
+   authors: bluecarrot16, JaidynReiman, ElizaWy, Joe White, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+   notes: original male pants by wulax, edited for female by Joe White, recolors and edits to v3 base by bluecarrot16, teen legs by ElizaWy derived from base, climb/jump/run/sit/emotes/revised combat by JaidynReiman based on ElizaWy's LPC Revised
+
+== legs_skirts_plain.json — Plain skirt
+   file: legs/skirts/plain
+   authors: bluecarrot16, Pierre Vigier (pvigier), Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by wulax, edited for female base by pvigier, edited for v3 base by bluecarrot16
+
+== shield.json — Shield
+   file: shield/male/crusader.png
+   authors: bluecarrot16, Sander Frenken (castelonia)
+   licenses: OGA-BY 3.0
+   file: shield/female/crusader.png
+   authors: bluecarrot16, Sander Frenken (castelonia)
+   licenses: OGA-BY 3.0
+   file: shield/male/spartan.png
+   authors: bluecarrot16, Sander Frenken (castelonia)
+   licenses: OGA-BY 3.0
+   file: shield/female/spartan.png
+   authors: bluecarrot16, Sander Frenken (castelonia)
+   licenses: OGA-BY 3.0
+   file: shield/male/round_black.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/female/round_black.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/male/round_brown.png
+   authors: Johannes Sjölund (wulax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   file: shield/female/round_brown.png
+   authors: Johannes Sjölund (wulax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   file: shield/male/round_gold.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/female/round_gold.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/male/round_green.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/female/round_green.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/male/round_silver.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/female/round_silver.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/male/round_yellow.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+   file: shield/female/round_yellow.png
+   authors: Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   notes: ?
+
+== shield_kite.json — Kite
+   file: shield/kite
+   authors: DarkwallLKE, Tuomo Untinen (reemax), Michael Whitlock (bigbeargames)
+   licenses: CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+
+== torso_aprons_apron.json — Apron
+   file: torso/aprons/apron
+   authors: Nila122
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+
+== torso_armour_leather.json — Leather
+   file: torso/armour/leather
+   authors: Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: adapted to v3 bases by bluecarrot16
+   file: torso/armour/leather/female
+   authors: adapted to v3 bases by bluecarrot16
+   licenses: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+   notes: recolor of torso/armour/leather/female/brown.png
+
+== torso_armour_plate.json — Plate
+   file: torso/armour/plate/male
+   authors: recolor by bigbeargames
+   licenses: color reduced to 7 colors and adapted to v3 bases by bluecarrot16
+   notes: original by wulax
+   file: torso/armour/plate/female
+   authors: adapted to female base by makrohn
+   licenses: recolor by bigbeargames
+   notes: original by wulax
+   file: torso/armour/plate/teen
+   authors: color reduced to 7 colors and adapted to v3 bases by bluecarrot16
+   licenses: adapted to teen base from male/female by JaidynReiman
+   notes: original by wulax
+
+== torso_chainmail.json — Chainmail
+   file: torso/chainmail
+   authors: Johannes Sjölund (wulax)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: minor edits by bluecarrot16
+
+== torso_clothes_longsleeve_formal.json — Collared/Formal Longsleeve
+   file: torso/clothes/longsleeve/formal
+   authors: bluecarrot16, Thane Brimhall (pennomi), laetissima, Johannes Sjölund (wulax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== torso_clothes_longsleeve_laced.json — Longsleeve laced
+   file: torso/clothes/longsleeve/laced
+   authors: bluecarrot16, JaidynReiman, Johannes Sjölund (wulax)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== torso_clothes_shortsleeve.json — Shortsleeve
+   file: torso/clothes/shortsleeve/shortsleeve/male
+   authors: bluecarrot16, ElizaWy, Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by ElizaWy walkcycle only; extended to all animations by adapting from longsleeve, edited to v3 bases by bluecarrot16
+   file: torso/clothes/shortsleeve/shortsleeve/female
+   authors: bluecarrot16, ElizaWy, Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+   notes: original by ElizaWy walkcycle only; extended to all animations by adapting from longsleeve, edited to v3 bases by bluecarrot16
+   file: torso/clothes/shortsleeve/shortsleeve/teen
+   authors: Nyom, bluecarrot16, ElizaWy, Stephen Challener (Redshrike)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+   file: torso/clothes/shortsleeve/shortsleeve/pregnant
+   authors: bluecarrot16, ElizaWy, Stephen Challener (Redshrike)
+   licenses: OGA-BY 3.0, GPL 3.0
+   notes: body by Redshrike, t-shirt by ElizaWy derived from base; pregnant tanktop by ElizaWy; tanktop edited by bluecarrot16 to make other pregnant shirts and match v3 bases
+
+== weapon_blunt_waraxe.json — Waraxe
+   file: weapon/blunt/waraxe
+   authors: Benjamin K. Smith (BenCreating), bluecarrot16, Sander Frenken (castelonia)
+   licenses: CC-BY-SA 3.0, GPL 3.0
+
+== weapon_ranged_bow_great.json — Great
+   file: weapon/ranged/bow/great
+   authors: Daniel Eddeland (daneeklu), gr3yh47, Johannes Sjölund (wulax), Pierre Vigier (pvigier)
+   licenses: CC-BY-SA 3.0
+   notes: modified by daneeklu, from "normal" bow by wulax; walk animations by pvigier; split into layers and tweaked for v3 character bases by bluecarrot16
+
+== weapon_sword_arming.json — Arming Sword
+   file: weapon/sword/arming
+   authors: ElizaWy; walk and down by JaidynReiman
+   licenses: OGA-BY 3.0

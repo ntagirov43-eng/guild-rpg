@@ -1,0 +1,130 @@
+# Карта иконок: лист,ряд,колонка -> id предметов (из ответа внешнего ИИ, 2026-12-08)
+# Формат строки: SHEET ROW COL: id1, id2, ... | RANGE a..b (разворачивается по живому порядку в паках)
+1 1 1: pick_flint, pick_slate
+1 1 2: pick_bone, pick_crawler_claw
+1 1 3: pick_oak_wedge
+1 1 4: pick_rusty, pick_novice_miner, pick_bog_iron
+1 2 1: pick_copper
+1 2 2: pick_tin_bronze, pick_bronze_heavy
+1 2 3: pick_quarry_hammer, pick_ash_iron, pick_shaft_breaker, pick_basalt_splitter
+1 2 4: pick_silver_vein, pick_geologist
+1 3 1: pick_tempered_iron, pick_reinforced_steel, pick_dread_miner
+1 3 2: pick_cobalt, pick_runic_shaft
+1 3 3: pick_crystal_edge, pick_golem_core, pick_star_ore
+1 3 4: pick_deep_lantern, pick_deep_lantern_pro
+1 4 1: pick_mithril, pick_gold_seeker
+1 4 2: pick_emerald_tooth, pick_venom_tip, pick_acid_etched, pick_plague_crystal
+1 4 3: pick_obsidian, pick_volcanic_glass, pick_abyss_spike, pick_rift_crusher, pick_reaper_beak
+1 4 4: pick_golden_bottom, pick_seal_anchor, pick_sovereign_pick
+2 1 1: ore_bog_iron, ore_limonite, ore_siderite_brown, ore_ochre_iron, ore_river_iron
+2 1 2: ore_hematite_red, ore_magnetite_raw, ore_slag_iron, ore_ash_iron, ore_dense_iron
+2 1 3: ore_native_copper, ore_chalcopyrite, ore_cuprite_red, ore_bornite_peacock, ore_steppe_copper
+2 1 4: ore_malachite_ore, ore_verdigris_copper, ore_garnierite
+2 2 1: ore_azurite_ore, ore_covellite, ore_chalcocite
+2 2 2: RANGE ore_cassiterite..ore_pure_tin
+2 2 3: ore_galena, ore_cerussite, ore_anglesite, ore_heavy_lead, ore_ilmenite, ore_wolframite, ore_ferberite, ore_molybdenite, ore_antimony_stibnite
+2 2 4: ore_zincite_red, ore_sphalerite, ore_smithsonite, ore_calamine, ore_bauxite_red, ore_crocoite, ore_vanadinite, ore_cinnabar_mild, ore_nickeline
+2 3 1: RANGE ore_peat_coal..ore_ash_coke, ore_pyrolusite, ore_manganite, ore_chromite, ore_steel_manganese, ore_patronite
+2 3 2: ore_native_sulfur, ore_brimstone_raw, ore_alum_shale, ore_millerite, ore_sphene_ore, ore_scheelite
+2 3 3: ore_pyrite_fool, ore_marcasite, ore_brass_vein, ore_pyrite_gold, ore_pentlandite, ore_calaverite
+2 3 4: ore_cobaltite, ore_skutterudite, ore_smaltite, ore_blue_cobalt
+2 4 1: RANGE ore_native_silver..ore_frost_silver, ore_silver_galena, ore_white_nickel, ore_mirror_chrome, ore_light_titan, ore_alunite, ore_anatase, ore_rutile_ore
+2 4 2: ore_rhodochrosite, ore_erythrite_bloom, ore_pyrargyrite, ore_proustite, ore_spring_vanadium
+2 4 3: ore_bismuth_raw, ore_sylvanite
+2 4 4: ore_quartz_gold, ore_placer_gold, ore_electrum_pale, ore_electrum_rich
+3 1 1: ore_deep_shaft_iron, ore_deep_black_iron, ore_deep_cold_steel, ore_deep_meteor_iron, ore_deep_echo_iron, ore_deep_anvil_ore, ore_deep_monolith_iron
+3 1 2: ore_deep_blood_iron, ore_deep_magnet_core, ore_deep_dread_iron
+3 1 3: ore_deep_basalt_ore, ore_deep_magma_vein, ore_deep_cinder_metal, ore_deep_ash_basalt, ore_deep_core_basalt, ore_deep_furnace_stone
+3 1 4: ore_deep_ember_ore, ore_deep_lava_slag, ore_deep_pyro_iron, ore_deep_ignis_ore
+3 2 1: ore_deep_arsenic, ore_deep_venom_copper, ore_deep_acid_pyrite, ore_deep_plague_ore, ore_deep_viper_stone, ore_deep_blight_vein, ore_deep_hydra_ore
+3 2 2: ore_deep_realgar, ore_deep_cinnabar_deep, ore_deep_orpiment, ore_deep_blood_obsidian
+3 2 3: ore_deep_mithril_raw, ore_deep_mithril_dust, ore_deep_mithril_vein, ore_deep_frost_mithril, ore_deep_silvery_mithril
+3 2 4: ore_deep_sky_mithril, ore_deep_star_mithril, ore_deep_runic_mithril, ore_deep_royal_mithril, ore_deep_aether_mithril
+3 3 1: ore_deep_blue_crystal, ore_deep_mana_vein, ore_deep_prism_ore, ore_deep_golem_shard, ore_deep_echo_crystal, ore_deep_frost_crystal
+3 3 2: ore_deep_amber_crystal, ore_deep_deep_quartz, ore_deep_resonator_ore, ore_deep_heart_crystal
+3 3 3: ore_deep_nugget_small, ore_deep_vein_gold, ore_deep_rose_gold, ore_deep_sun_gold, ore_deep_crown_gold, ore_deep_orichalcum, ore_deep_anchor_gold, ore_deep_imperial_nugget
+3 3 4: ore_deep_platinum_raw, ore_deep_white_gold, ore_deep_snow_obsidian
+3 4 1: ore_deep_obsidian_raw, ore_deep_sheen_obsidian, ore_deep_dense_glass, ore_deep_shadow_glass, ore_deep_flame_obsidian, ore_deep_razor_obsidian, ore_deep_void_glass, ore_deep_imperial_obsidian
+3 4 2: RANGE ore_deep_gloam_ore..ore_deep_eclipse_ore
+3 4 3: RANGE ore_deep_abyss_iron..ore_deep_heart_abyss
+3 4 4: RANGE ore_deep_seal_bronze..ore_deep_sovereign_ore
+4 1 1: axe_stone_hatchet, axe_flint_cleaver, axe_golem_edge
+4 1 2: axe_bone_chopper, axe_fang_notched
+4 1 3: axe_camp_hatchet, axe_woodcutter_old, axe_pine_splitter, axe_village_carpenter, axe_ranger_tomahawk
+4 1 4: axe_twig_billhook, axe_thorn_hatchet, axe_resin_scraper, axe_sap_collector
+4 2 1: axe_copper_hatchet, axe_copper_broad
+4 2 2: axe_bronze_feller, axe_bronze_bearded, axe_golden_woodcutter
+4 2 3: axe_iron_hand, axe_iron_forest, axe_hunter_feller, axe_bog_hatchet, axe_ash_cleaver, axe_tempered_feller, axe_tom_master
+4 2 4: axe_iron_double, axe_nordic_broad, axe_deepwood_maul, axe_storm_splitter
+4 3 1: axe_silver_bark, axe_moonbark_axe, axe_starlight_broad
+4 3 2: axe_steel_woodsman, axe_runic_lumber, axe_basalt_cleaver
+4 3 3: axe_cobalt_hatchet, axe_cobalt_feller
+4 3 4: axe_gloam_blade, axe_stalker_crescent, axe_twilight_crescent, axe_reaper_hatchet
+4 4 1: axe_crystal_hatchet
+4 4 2: axe_mithril_hatchet, axe_mithril_feller
+4 4 3: axe_dryad_blessed, axe_crawler_acid, axe_venom_sap, axe_plague_bark, axe_seal_keeper, axe_worldtree_edge, axe_eternal_grove, axe_ancient_oakbane, axe_deep_root_cleaver
+4 4 4: axe_obsidian_hatchet, axe_obsidian_feller, axe_ember_blade, axe_abyss_lumber, axe_rift_feller, axe_abyssal_double, axe_sovereign_axe
+5 1 1: wpn_oak_club
+5 1 2: wpn_flint_dagger, wpn_thorn_knife, wpn_crawler_stinger
+5 1 3: wpn_rusty_sabre, wpn_hunter_machete
+5 1 4: wpn_viper_dagger, wpn_venom_scimitar
+5 2 1: wpn_copper_spear, wpn_bog_spear, wpn_runic_lance
+5 2 2: wpn_bronze_gladius, wpn_gold_seal_blade
+5 2 3: wpn_iron_mace, wpn_basalt_flail
+5 2 4: wpn_steel_rapier, wpn_silver_shortblade
+5 3 1: wpn_guard_halberd, wpn_abyss_halberd
+5 3 2: wpn_fang_katana
+5 3 3: wpn_ash_warhammer, wpn_golem_crusher
+5 3 4: wpn_crystal_estoc, wpn_cobalt_broadsword
+5 4 1: wpn_stalker_claws
+5 4 2: wpn_mithril_claymore, wpn_hydra_fang_sword
+5 4 3: wpn_plague_scythe
+5 4 4: wpn_obsidian_greatsword, wpn_seal_sovereign
+6 1 1: arm_linen_hood
+6 1 2: arm_boar_helm, arm_bronze_sallet, arm_swamp_visor, arm_cobalt_helm
+6 1 3: arm_herb_mask, arm_plague_doctor_mask
+6 1 4: arm_crystal_crown, arm_seal_diadem
+6 2 1: arm_obsidian_helm
+6 2 2: arm_padded_gambeson, arm_stalker_jerkin
+6 2 3: arm_scout_cloak, arm_alchemist_coat
+6 2 4: arm_copper_brigandine
+6 3 1: arm_crawler_carapace
+6 3 2: arm_cobalt_cuirass, arm_seal_aegis_armor
+6 3 3: arm_golem_plate
+6 3 4: arm_abyss_mantle
+6 4 1: arm_bark_buckler, arm_reinforced_round, arm_crawler_shell_shield
+6 4 2: arm_bronze_kite, arm_steel_heater, arm_cobalt_aegis, arm_venomguard_shield
+6 4 3: arm_crystal_bulwark, arm_mithril_pavise
+6 4 4: arm_seal_bastion
+7 1 1: antidote_herb, antidote_elixir
+7 1 2: potion_mana_small, potion_mana_greater
+7 1 3: potion_stamina, elixir_guild_focus
+7 1 4: elixir_berserk, elixir_seal_awakening
+7 2 1: elixir_ironskin
+7 2 2: potion_regen_dew
+7 2 3: oil_venom, oil_plague_coat
+7 2 4: oil_ember, oil_golem_breaker
+7 3 1: oil_silver_moon, oil_swiftness, oil_frost_mint
+7 3 2: oil_vampiric
+7 3 3: oil_abyss_coat
+7 3 4: oil_guild_whetstone
+7 4 1: scroll_heal_wave, scroll_venom_cloud
+7 4 2: scroll_flame_nova
+7 4 3: scroll_thunder_strike, scroll_mana_surge, scroll_seal_barrier
+7 4 4: scroll_abyss_nova, scroll_sanctuary
+8 1 1: gift_forest_wreath
+8 1 2: gift_wolf_charm
+8 1 3: gift_star_brooch
+8 1 4: gift_honey_pie
+8 2 1: gift_moon_tea
+8 2 2: gift_amber_comb
+8 2 3: gift_dew_crystal
+8 2 4: gift_scarf_scout
+8 3 1: upgrade_copper_rivets, upgrade_lumber_wedge
+8 3 2: upgrade_venom_edge, upgrade_chromite_temper
+8 3 3: upgrade_antivenom_lining, upgrade_miner_grip
+8 3 4: upgrade_silver_rune
+8 4 1: upgrade_tungsten_core, upgrade_cobalt_balance
+8 4 2: upgrade_titan_plates
+8 4 3: upgrade_geologist_lens
+8 4 4: upgrade_alchemist_filter
